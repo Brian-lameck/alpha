@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alpha | Premium Global Marketplace</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="container container-flex">
+            <p>Hi! <a href="#" onclick="triggerAlert('Sign In Window')">Sign in</a> or <a href="#" onclick="triggerAlert('Registration Portal')">register</a></p>
+            <ul class="top-links">
+                <li><a href="#" onclick="triggerAlert('Daily Deals Corner')">Daily Deals</a></li>
+                <li><a href="#" onclick="triggerAlert('Help Center System')">Help & Contact</a></li>
+                <li><a href="#" onclick="triggerAlert('Seller Dashboard')">Sell</a></li>
+                <li><a href="#" id="watchlist-nav" onclick="triggerAlert('Watchlist System')">Watchlist </a></li>
+                <li>
+                    <a href="#" id="cart-nav" class="cart-link" onclick="triggerAlert('Shopping Cart Drawer')">
+                        Cart  <span id="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <header class="main-header">
+        <div class="container header-flex">
+            <div class="logo" id="logo-btn">
+                <span class="l-a">A</span><span class="l-l">l</span><span class="l-p">p</span><span class="l-h">h</span><span class="l-a2">a</span>
+            </div>
+            
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="Search for anything...">
+                <select id="category-select">
+                    <option value="all">All Categories</option>
+                    <option value="electronics">Electronics</option>
+                    <option value="motors">Motors</option>
+                    <option value="fashion">Fashion</option>
+                    <option value="collectibles">Collectibles</option>
+                </select>
+                <button id="search-btn">Search</button>
+            </div>
+        </div>
+    </header>
+
+    <nav class="categories-nav">
+        <div class="container">
+            <ul id="main-nav-links">
+                <li><a href="#" class="nav-link active" data-target="all">Home</a></li>
+                <li><a href="#" class="nav-link" data-target="about">Why Alpha?</a></li>
+                <li><a href="#" class="nav-link" data-target="electronics">Electronics</a></li>
+                <li><a href="#" class="nav-link" data-target="motors">Motors</a></li>
+                <li><a href="#" class="nav-link" data-target="fashion">Fashion</a></li>
+                <li><a href="#" class="nav-link" data-target="collectibles">Collectibles</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container content-frame">
+        
+        <div id="marketplace-view" class="view-panel active">
+            <section class="hero-banner animated-element fade-up">
+                <div class="hero-text">
+                    <h2>The Future of Smart Auctions.</h2>
+                    <p>Experience real-time verified bidding and direct logistics with Alpha premium protection.</p>
+                    <button class="btn-secondary" onclick="triggerAlert('Live Deal Streams')">Explore Live Events</button>
+                </div>
+            </section>
+
+            <section class="feed-section">
+                <h3 class="section-title" id="feed-header-title">Trending Discoveries</h3>
+                <div class="products-grid" id="products-grid">
+                    </div>
+            </section>
+        </div>
+
+        <div id="about-view" class="view-panel hidden">
+            <section class="about-container animated-element fade-up">
+                <div class="about-header">
+                    <h2>Why Millions Choose Alpha</h2>
+                    <p class="subtitle">Setting a brand new standard for transparency, fairness, and speed in global commerce.</p>
+                </div>
+                
+                <hr class="section-divider">
+
+                <div class="about-hero-block">
+                    <div class="about-story">
+                        <h3>Evolving The Digital Auction House</h3>
+                        <p>Alpha was forged out of a distinct economic need: the modern internet lost its sense of market community. Legacy commercial storefronts have evolved into bloated, sterile corporate catalogs, while standard direct auction sites are plagued by automated sniper bots, invisible price inflation, and unverified sellers.</p>
+                        <blockquote>
+                            "We didn't just build another storefront. We re-engineered the mechanics of human-to-human trade to ensure everybody gets an honest deal."
+                        </blockquote>
+                        <p>At Alpha, we treat every transaction as a partnership. By combining high-speed cloud transaction systems with ironclad item validation protocols, we protect your wallet, your time, and your business growth.</p>
+                    </div>
+                </div>
+
+                <div class="pillars-grid">
+                    <div class="pillar-card">
+                        <div class="pillar-icon"></div>
+                        <h4>Alpha-Shield Escrow</h4>
+                        <p>Funds remain locked securely in stasis until your cargo safely docks, parses inspections, and meets absolute accuracy markers. Complete peace of mind.</p>
+                    </div>
+                    <div class="pillar-card">
+                        <div class="pillar-icon"></div>
+                        <h4>Anti-Sniper Fair Play</h4>
+                        <p>Our proprietary dynamic-extension engine elongates tight bid wars by 60 seconds if actions trigger right at expiration. No bot hijacking allowed.</p>
+                    </div>
+                    <div class="pillar-card">
+                        <div class="pillar-icon"></div>
+                        <h4>Curated Provenance</h4>
+                        <p>High-value tech assets, luxury apparel, and rare collectible pieces require strict certified verifications before passing validation filters to hit our public feed grid.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Alpha Inc. Built with absolute integrity. <a href="#" id="footer-about">Why Us?</a> · <a href="#" onclick="triggerAlert('Platform Terms Matrix')">Platform Policies</a> · <a href="#" onclick="triggerAlert('Legal Compliance Framework')">Legal Framework</a>.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
